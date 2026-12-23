@@ -6,6 +6,7 @@ Things I made:
 
 - [tiesonchain.com](https://tiesonchain.com) reads tokenized funds from every blockchain each night and says when the numbers don't match ([code](https://github.com/ties-onchain/ties-model))
 - [rds-pg14-audit](https://github.com/stephanet88/rds-pg14-audit) tells you what AWS will charge for an old PostgreSQL, from your Terraform or CDK files
+- [ask-the-notice](https://github.com/stephanet88/ask-the-notice) answers questions about a US grant notice with the page and the exact quote, or says the notice doesn't say
 - [onchain-stocks-mcp](https://github.com/stephanet88/onchain-stocks-mcp) lets an assistant compare tokenized stocks with the real share price
 - [naf-2025](https://github.com/stephanet88/naf-2025) has the new French activity codes, ready before the January switch
 - [shopify-jan1-audit](https://github.com/stephanet88/shopify-jan1-audit) checks a Shopify app against the January 2027 rules
